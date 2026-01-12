@@ -3,6 +3,8 @@
 This is a **React Native** application configured with a basic **App Store release automation pipeline** using **Fastlane**.  
 The project demonstrates how to build and ship an iOS app using automated scripts.
 
+[Full Guide to Create an App Store Release Automation Pipeline in React Native.](https://www.sevensquaretech.com/app-store-release-automation-pipeline-react-native-github-code)
+
 ---
 
 ## 📦 Project Information
